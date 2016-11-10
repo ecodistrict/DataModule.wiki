@@ -10,4 +10,9 @@ The standard geometry format used is the WKT (LOD 0 only). The ones for attribut
 Each case and variant studies have their owns data.
 
 
+## DataUpload service
+
+This is a python script that can open a webpage that display and authorized a file selection, a button to launch the upload and a text result status.
+It is alos capable of checking and to upload a well-defined / filled csv tempate file to store them into the right database fields.
+
 
