@@ -15,7 +15,25 @@ There will create the public tables necessary for the data management.
 
 ## Deploy the script
 
+ECODISTRICT
+Create user CSTB and add it to sudoers group
+$ sudo adduser cstb
+-> answer all question (you can skip all after the pass question)
+$ sudo adduser cstb sudo
+
+Follow django-nginx-unicorn-postgres-server tutorial in tipsandTricks in Gitlab
+and the git tutorial for the hook post-update in git
+
+Install Tornado framework
+$ sudo pip install tornado
+
+Nginx with this conf :
+https://github.com/richstoner/tornado-application-framework/blob/master/config/nginx.conf
+
+Or follow:
 [Tornado](http://www.tornadoweb.org/en/stable/guide/running.html)
+
+
 * Install the python script module.
 * launch it using the right parameter for postgres connection :
 
