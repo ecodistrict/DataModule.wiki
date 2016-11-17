@@ -30,17 +30,14 @@ Python 2.7 (for posgres connection reason, python 3 was set aside)
 
 You could run requirements.txt ou install the différents packages:
 
-backports-abc==0.4
-certifi==2016.8.31
-future==0.15.2
-pefile==2016.3.28
-psycopg2==2.6.2
-# pypiwin32==219
-singledispatch==3.4.0.3
-six==1.10.0
-tornado==4.4.1
-wheel==0.24.0
-
-
+* backports-abc==0.4
+* certifi==2016.8.31
+* future==0.15.2
+* pefile==2016.3.28
+* psycopg2==2.6.2
+* singledispatch==3.4.0.3
+* six==1.10.0
+* tornado==4.4.1
+* wheel==0.24.0
 
 
